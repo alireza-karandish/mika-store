@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react"; // تغییر
 import Image from "next/image"; // تغییر: به‌جای <img>
 import type { Banner } from "@/constants/banners";
+import Link from "next/link";
 
 type CarouselProps = {
   slides: Banner[]; // تغییر: داده از بیرون می‌آید
@@ -25,22 +26,25 @@ function Carousel({ slides }: CarouselProps) {
   return (
     <div className="relative mx-auto aspect-[16/6] w-full max-w-6xl overflow-hidden rounded-lg"> {/* slideshow-container */}
       {slides.map((slide, index) => (
-        <div
-          key={slide.id}
-          className={`absolute inset-0 transition-opacity duration-1000 ${
-            index === current ? "opacity-100" : "opacity-0"
-          }`} // تغییر: به‌جای display none/block و fade
-        >
+       <div
+  key={slide.id}
+  className={`absolute inset-0 transition-opacity duration-1000 ${
+    index === current
+      ? "opacity-100"
+      : "pointer-events-none opacity-0" // تغییر: اسلاید نامرئی کلیک نگیرد
+  }`}
+>
           <div className="absolute start-0 top-0 z-10 px-3 py-2 text-xs text-gray-100"> {/* numbertext */}
             {index + 1} / {slides.length}
           </div>
-
+            <Link href={slide.href}>
           <Image
             src={slide.src}
             alt={slide.caption}
             fill
             className="object-cover"
           />
+          </Link>
 
           <div className="absolute inset-x-0 bottom-2 z-10 px-3 py-2 text-center text-sm text-gray-100"> {/* text */}
             {slide.caption}

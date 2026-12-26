@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
+import { Vazirmatn } from "next/font/google"; // تغییر
 
 import "./globals.css";
 import Layout from "@/components/layout/Layout";
+import { CartContextProvider } from "@/context/CartContext";
+
+const vazir = Vazirmatn({ // تغییر
+  subsets: ["arabic", "latin"],
+});
 
 export const metadata: Metadata = {
   title: "MIKA",
@@ -10,11 +16,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
-       <body>
-      <Layout>
-      {children}
-      </Layout>
+    <html lang="fa" dir="rtl"> 
+      <body className={vazir.className}> 
+        <CartContextProvider>
+          <Layout>{children}</Layout>
+        </CartContextProvider>
       </body>
     </html>
   );

@@ -1,0 +1,108 @@
+{
+  "categories": [
+    {
+      "id": "makeup",
+      "title": "لوازم آرایشی",
+      "subCategories": [
+        { "id": "face", "title": "صورت" },
+        { "id": "eyes", "title": "چشم" },
+        { "id": "lips", "title": "لب" }
+      ]
+    },
+    {
+      "id": "skincare",
+      "title": "مراقبت از پوست",
+      "subCategories": [
+        { "id": "cream", "title": "کرم" },
+        { "id": "serum", "title": "سرم" },
+        { "id": "sunscreen", "title": "ضدآفتاب" }
+      ]
+    },
+    {
+      "id": "personal",
+      "title": "بهداشت شخصی",
+      "subCategories": [
+        { "id": "hand", "title": "دست" },
+        { "id": "body", "title": "بدن" },
+        { "id": "oral", "title": "دهان" }
+      ]
+    },
+    {
+      "id": "perfume",
+      "title": "عطر و اسپری",
+      "subCategories": [
+        { "id": "women", "title": "زنانه" },
+        { "id": "men", "title": "مردانه" },
+        { "id": "spray", "title": "اسپری" }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "لباس",
+      "subCategories": [
+        { "id": "women", "title": "زنانه" },
+        { "id": "men", "title": "مردانه" },
+        { "id": "underwear", "title": "زیر پوش" }
+      ]
+    },
+    {
+      "id": "electronics",
+      "title": "لوازم برقی",
+      "subCategories": [
+        { "id": "men", "title": "مردانه" },
+        { "id": "women", "title": "زنانه" },
+        { "id": "hygiene", "title": "بهداشتی" }
+        
+      ]
+    }
+  ],
+  "products": [
+    { "id": "1", "categoryId": "makeup", "subId": "face", "title": "کرم پودر", "description": "پوشش کامل", "price": 280000, "discount": 15, "rating": 4.6, "reviewCount": 98, "image": "" },
+    { "id": "2", "categoryId": "makeup", "subId": "face", "title": "کانتور صورت", "description": "مات", "price": 190000, "discount": 0, "rating": 4.3, "reviewCount": 45, "image": "" },
+    { "id": "3", "categoryId": "makeup", "subId": "face", "title": "رژگونه", "description": "درخشان", "price": 160000, "discount": 10, "rating": 4.5, "reviewCount": 72, "image": "" },
+    { "id": "4", "categoryId": "makeup", "subId": "eyes", "title": "ریمل حجم‌دهنده", "description": "ضدآب", "price": 140000, "discount": 0, "rating": 4.4, "reviewCount": 110, "image": "" },
+    { "id": "5", "categoryId": "makeup", "subId": "eyes", "title": "خط چشم", "description": "مشکی ماندگار", "price": 95000, "discount": 20, "rating": 4.2, "reviewCount": 64, "image": "" },
+    { "id": "6", "categoryId": "makeup", "subId": "eyes", "title": "پالت سایه", "description": "۱۲ رنگ", "price": 340000, "discount": 0, "rating": 4.8, "reviewCount": 156, "image": "" },
+    { "id": "7", "categoryId": "makeup", "subId": "lips", "title": "رژلب مایع", "description": "مات", "price": 130000, "discount": 25, "rating": 4.7, "reviewCount": 203, "image": "" },
+    { "id": "8", "categoryId": "makeup", "subId": "lips", "title": "رژلب جامد", "description": "مرطوب‌کننده", "price": 110000, "discount": 0, "rating": 4.3, "reviewCount": 77, "image": "" },
+    { "id": "9", "categoryId": "makeup", "subId": "lips", "title": "بالم لب", "description": "ترمیم‌کننده", "price": 60000, "discount": 0, "rating": 4.5, "reviewCount": 90, "image": "" },
+
+    { "id": "10", "categoryId": "skincare", "subId": "cream", "title": "کرم آبرسان", "description": "پوست خشک", "price": 210000, "discount": 20, "rating": 4.8, "reviewCount": 180, "image": "" },
+    { "id": "11", "categoryId": "skincare", "subId": "cream", "title": "کرم شب", "description": "ترمیم‌کننده", "price": 260000, "discount": 0, "rating": 4.6, "reviewCount": 95, "image": "" },
+    { "id": "12", "categoryId": "skincare", "subId": "cream", "title": "کرم دور چشم", "description": "ضدپف", "price": 175000, "discount": 10, "rating": 4.4, "reviewCount": 60, "image": "" },
+    { "id": "13", "categoryId": "skincare", "subId": "serum", "title": "سرم ویتامین C", "description": "روشن‌کننده", "price": 320000, "discount": 30, "rating": 4.9, "reviewCount": 245, "image": "" },
+    { "id": "14", "categoryId": "skincare", "subId": "serum", "title": "سرم هیالورونیک", "description": "آبرسان", "price": 290000, "discount": 0, "rating": 4.7, "reviewCount": 132, "image": "" },
+    { "id": "15", "categoryId": "skincare", "subId": "sunscreen", "title": "ضدآفتاب SPF50", "description": "بی‌رنگ", "price": 230000, "discount": 15, "rating": 4.8, "reviewCount": 310, "image": "" },
+    { "id": "16", "categoryId": "skincare", "subId": "sunscreen", "title": "ضدآفتاب رنگی", "description": "مناسب پوست چرب", "price": 245000, "discount": 0, "rating": 4.5, "reviewCount": 118, "image": "" },
+
+    { "id": "17", "categoryId": "personal", "subId": "hand", "title": "کرم دست", "description": "مرطوب‌کننده", "price": 120000, "discount": 20, "rating": 4.8, "reviewCount": 124, "image": "" },
+    { "id": "18", "categoryId": "personal", "subId": "hand", "title": "صابون دست", "description": "ضدباکتری", "price": 45000, "discount": 10, "rating": 4.2, "reviewCount": 56, "image": "" },
+    { "id": "19", "categoryId": "personal", "subId": "hand", "title": "ماسک دست", "description": "ترمیم‌کننده", "price": 150000, "discount": 0, "rating": 4.6, "reviewCount": 91, "image": "" },
+    { "id": "20", "categoryId": "personal", "subId": "body", "title": "لوسیون بدن", "description": "نرم‌کننده", "price": 175000, "discount": 0, "rating": 4.4, "reviewCount": 68, "image": "" },
+    { "id": "21", "categoryId": "personal", "subId": "body", "title": "اسکراب بدن", "description": "لایه‌بردار", "price": 140000, "discount": 10, "rating": 4.3, "reviewCount": 52, "image": "" },
+    { "id": "22", "categoryId": "personal", "subId": "oral", "title": "خمیردندان سفیدکننده", "description": "حاوی فلوراید", "price": 85000, "discount": 0, "rating": 4.5, "reviewCount": 140, "image": "" },
+    { "id": "23", "categoryId": "personal", "subId": "oral", "title": "دهان‌شویه", "description": "ضدپلاک", "price": 95000, "discount": 15, "rating": 4.4, "reviewCount": 83, "image": "" },
+
+    { "id": "24", "categoryId": "perfume", "subId": "women", "title": "ادکلن زنانه گل‌ها", "description": "رایحه‌ی شیرین", "price": 850000, "discount": 20, "rating": 4.7, "reviewCount": 165, "image": "" },
+    { "id": "25", "categoryId": "perfume", "subId": "women", "title": "ادوپرفیوم ونیل", "description": "ماندگاری بالا", "price": 1200000, "discount": 0, "rating": 4.8, "reviewCount": 120, "image": "" },
+    { "id": "26", "categoryId": "perfume", "subId": "men", "title": "ادکلن مردانه چوبی", "description": "رایحه‌ی گرم", "price": 950000, "discount": 10, "rating": 4.6, "reviewCount": 142, "image": "" },
+    { "id": "27", "categoryId": "perfume", "subId": "men", "title": "ادکلن اسپرت", "description": "رایحه‌ی تازه", "price": 780000, "discount": 0, "rating": 4.4, "reviewCount": 98, "image": "" },
+    { "id": "28", "categoryId": "perfume", "subId": "spray", "title": "اسپری بدن", "description": "خنک‌کننده", "price": 90000, "discount": 0, "rating": 4.2, "reviewCount": 76, "image": "" },
+    { "id": "29", "categoryId": "perfume", "subId": "spray", "title": "اسپری مو", "description": "عطر مو", "price": 130000, "discount": 15, "rating": 4.3, "reviewCount": 54, "image": "" },
+
+    { "id": "30", "categoryId": "clothing", "subId": "women", "title": "بلوز زنانه", "description": "نخی", "price": 450000, "discount": 20, "rating": 4.4, "reviewCount": 66, "image": "" },
+    { "id": "31", "categoryId": "clothing", "subId": "women", "title": "شلوار زنانه", "description": "راسته", "price": 580000, "discount": 0, "rating": 4.5, "reviewCount": 81, "image": "" },
+    { "id": "32", "categoryId": "clothing", "subId": "men", "title": "تیشرت مردانه", "description": "نخی", "price": 320000, "discount": 10, "rating": 4.3, "reviewCount": 94, "image": "" },
+    { "id": "33", "categoryId": "clothing", "subId": "men", "title": "پیراهن مردانه", "description": "آستین بلند", "price": 520000, "discount": 0, "rating": 4.6, "reviewCount": 73, "image": "" },
+    { "id": "34", "categoryId": "clothing", "subId": "underwear", "title": "ست زیرپوش زنانه", "description": "نخی", "price": 210000, "discount": 15, "rating": 4.4, "reviewCount": 59, "image": "" },
+    { "id": "35", "categoryId": "clothing", "subId": "underwear", "title": "زیرپوش مردانه", "description": "بسته‌ی سه‌تایی", "price": 180000, "discount": 0, "rating": 4.3, "reviewCount": 48, "image": "" },
+
+    { "id": "36", "categoryId": "electronics", "subId": "men", "title": "ریش‌تراش", "description": "شارژی", "price": 950000, "discount": 15, "rating": 4.5, "reviewCount": 73, "image": "" },
+    { "id": "37", "categoryId": "electronics", "subId": "men", "title": "ماشین اصلاح", "description": "ضدآب", "price": 780000, "discount": 0, "rating": 4.4, "reviewCount": 61, "image": "" },
+    { "id": "38", "categoryId": "electronics", "subId": "women", "title": "سشوار", "description": "یونیزه", "price": 1200000, "discount": 20, "rating": 4.7, "reviewCount": 140, "image": "" },
+    { "id": "39", "categoryId": "electronics", "subId": "women", "title": "اتو مو", "description": "سرامیکی", "price": 890000, "discount": 0, "rating": 4.6, "reviewCount": 97, "image": "" },
+    { "id": "40", "categoryId": "electronics", "subId": "hygiene", "title": "مسواک برقی", "description": "شارژی", "price": 650000, "discount": 10, "rating": 4.5, "reviewCount": 84, "image": "" },
+    { "id": "41", "categoryId": "electronics", "subId": "hygiene", "title": "واترجت", "description": "قابل حمل", "price": 1100000, "discount": 0, "rating": 4.3, "reviewCount": 58, "image": "" }
+  ],
+  "cart": []
+}
